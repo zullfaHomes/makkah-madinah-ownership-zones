@@ -10,8 +10,8 @@ with who may buy there and what may be held.
 The Real Estate General Authority (REGA) publishes these boundaries only on an interactive map, the
 [Saudi Properties portal](https://saudiproperties.rega.gov.sa/zones). This dataset puts them in a
 form a researcher, a journalist, a developer or a mapping tool can use directly. It is compiled and
-kept current by [Zullfa](https://zullfa.com), the independent guide for Muslims abroad buying
-property in Makkah and Madinah.
+kept current by [Zullfa](https://zullfa.com), a REGA-licensed property team run from Madinah
+(FAL licence 1200051695) that helps Muslims worldwide buy a home in Makkah and Madinah without flying in.
 
 - **Files:** [`data/zones.geojson`](data/zones.geojson) (boundaries and every field) and
   [`data/zones.csv`](data/zones.csv) (one row per zone, no geometry)
@@ -101,9 +101,10 @@ any earlier version can still be cited.
 GitHub's "Cite this repository" button gives this in other formats from [`CITATION.cff`](CITATION.cff).
 Each release is archived on Zenodo. The DOI above, 10.5281/zenodo.23934820, always resolves to the latest version; version 2026.11.0 is 10.5281/zenodo.23934821.
 
-## Not legal advice
+## Before you buy
 
-This is a reference dataset, not legal advice. Zone boundaries and rules can change. Before a
-purchase, check the zone on the Saudi Properties portal and with a REGA-licensed broker or a lawyer.
+This is a reference dataset. Zone boundaries and rules can change, so before a purchase check the zone
+on the Saudi Properties portal, or ask [Zullfa's team](https://zullfa.com/buy-with-zullfa) to check it
+for you; for how a law applies to you, see a lawyer.
 Zullfa's [law tracker](https://zullfa.com/law-tracker) follows the rules, and its
 [figures page](https://zullfa.com/figures) has more data on the same terms.
